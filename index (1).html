@@ -1,0 +1,156 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#D95C7A"><link rel="icon" href="icons/icon-192.png"><link rel="apple-touch-icon" href="icons/icon-192.png"><title>Glow Ventas · Tu tienda de maquillaje</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FFF5EC;--card:#fff;--ink:#4A2416;--mut:#8a6a5e;--p:#D95C7A;--p2:#EFA0AD;--p3:#F3B6C4;--p4:#F8D8CC;--line:#efd9d0;--ok:#4f8a5b;--wr:#c0502d;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#2a1710;--card:#3a2218;--ink:#FFF5EC;--mut:#d2b3a7;--line:#5a382b;--ok:#8fcf9b;--wr:#ff9b78;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#2a1710;--card:#3a2218;--ink:#FFF5EC;--mut:#d2b3a7;--line:#5a382b;--ok:#8fcf9b;--wr:#ff9b78;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 Outfit,system-ui,sans-serif}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;margin:0}
+.w{max-width:1100px;margin:0 auto;padding:14px}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:6px 0 12px}
+.hd h1{font-size:34px;color:var(--p);letter-spacing:-.5px}.hd small{color:var(--mut)}
+nav{display:flex;gap:6px;overflow-x:auto;padding-bottom:6px;margin-bottom:12px}
+.tb{border:1px solid var(--line);background:var(--card);color:var(--ink);padding:9px 16px;border-radius:99px;font:600 14px Outfit,sans-serif;cursor:pointer;white-space:nowrap}
+.tb.on{background:var(--p);border-color:var(--p);color:#fff}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;margin-bottom:14px}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.kpi{border-radius:18px;padding:16px;background:var(--p4);color:#4A2416}
+.kpi.d{background:var(--ink);color:var(--bg)}.kpi.p{background:var(--p);color:#fff}
+.kpi b{display:block;font:700 26px Fraunces,serif}.kpi span{font-size:13px;opacity:.85}
+.pg{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(160px,1fr))}
+.pc{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--card)}
+.im{aspect-ratio:1;display:flex;align-items:center;justify-content:center;font:700 40px Fraunces,serif;color:#fff;background-size:cover;background-position:center}
+.pc div.in{padding:10px}.pc b{display:block}
+.tag{display:inline-block;padding:2px 9px;border-radius:99px;font-size:12px;background:var(--p4);color:#4A2416}.tag.w2{background:var(--wr);color:#fff}.tag.ok{background:var(--ok);color:#fff}
+button{font-family:inherit}
+.b,.g{border-radius:12px;padding:9px 16px;font-weight:600;font-size:14px;cursor:pointer;border:1px solid var(--p)}
+.b{background:var(--p);color:#fff}.g{background:transparent;color:var(--p)}.dn{color:var(--wr);border-color:var(--wr)}
+.sm{padding:3px 11px;border-radius:9px}
+input,select{width:100%;padding:9px 11px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:inherit}
+input[type=color]{padding:2px;height:40px}
+label{display:block;font-size:13px;color:var(--mut);margin-bottom:8px}
+.r2{display:grid;grid-template-columns:1fr 1fr;gap:10px}.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:8px}
+.tw{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);white-space:nowrap}th{color:var(--mut);font-weight:500}
+.mb{position:fixed;inset:0;background:rgba(40,15,8,.55);display:flex;align-items:center;justify-content:center;padding:14px;z-index:20}
+.md{background:var(--card);border-radius:20px;padding:20px;width:100%;max-width:460px;max-height:92vh;overflow:auto}
+.sp{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.two{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.mu{color:var(--mut)}.neg{color:var(--wr)}.pos{color:var(--ok)}
+.pv img{width:80px;height:80px;object-fit:cover;border-radius:12px}.gm{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;max-width:420px;margin:14px auto}.cd{aspect-ratio:1;border-radius:16px;border:0;font-size:34px;cursor:pointer;background:var(--p);color:#fff}.cd.o{background:var(--p4)}.cd.m{background:var(--ok)}.bar{height:12px;border-radius:9px;background:var(--p4);overflow:hidden}.bar i{display:block;height:100%;background:var(--p)}
+</style></head><body><div class="w">
+<div class="hd"><div><h1>glow ventas</h1><small>Todo tu negocio de maquillaje en un solo lugar</small></div><div class="mu" id="dt"></div></div>
+<nav id="nav"></nav><div id="app"></div><div id="m"></div>
+</div>
+<script>
+const $=s=>document.querySelector(s),K='glowventas1',CATS=['Rostro','Labios','Ojos','Mejillas','Accesorios','Skincare','Otros'],PAYS=['Efectivo','Yape','Plin','Tarjeta','Transferencia'],MES=['Ene','Feb','Mar','Abr','May','Jun','Jul','Ago','Sep','Oct','Nov','Dic'];
+const fmt=n=>'S/ '+(+n||0).toLocaleString('es-PE',{minimumFractionDigits:2,maximumFractionDigits:2});
+const ds=d=>{const z=new Date(d);return z.getFullYear()+'-'+String(z.getMonth()+1).padStart(2,'0')+'-'+String(z.getDate()).padStart(2,'0')};
+const today=()=>ds(new Date()),uid=()=>Math.random().toString(36).slice(2,9);
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let S,tab='panel',mode='d',fm=today().slice(0,7),q='',cat='',cart=[],F={cl:'',pay:'Efectivo',disc:0},tmp='',arm=0;
+function seed(){
+ const pr=[['p1','Base líquida tono medio','Rostro',55,28,14,5,'#C69273'],['p2','Labial mate Rosa Glow','Labios',32,12,20,6,'#D95C7A'],['p3','Gloss Cherry','Labios',28,10,4,6,'#B23A48'],['p4','Rubor cremoso Peach','Mejillas',35,14,12,4,'#EFA0AD'],['p5','Iluminador líquido','Rostro',42,17,9,4,'#F8D8CC'],['p6','Máscara de pestañas','Ojos',30,11,16,5,'#4A2416'],['p7','Paleta de sombras nude','Ojos',68,29,7,3,'#B88A78'],['p8','Set de brochas x8','Accesorios',75,32,5,3,'#F3B6C4']].map(a=>({id:a[0],name:a[1],cat:a[2],price:a[3],cost:a[4],stock:a[5],min:a[6],col:a[7],img:''}));
+ const cl=[['c1','Valeria Quispe','987 654 321','Prefiere tonos cálidos'],['c2','Camila Rojas','954 321 876',''],['c3','Daniela Flores','912 345 678','Compra por Instagram'],['c4','Lucía Mendoza','999 111 222','']].map(a=>({id:a[0],name:a[1],phone:a[2],note:a[3]}));
+ let r=7;const R=()=>(r=(r*9301+49297)%233280)/233280,sales=[];
+ for(let i=45;i>=0;i--){const n=Math.floor(R()*4);for(let j=0;j<n;j++){const z=new Date();z.setDate(z.getDate()-i);const it=[],m=1+Math.floor(R()*3);for(let k=0;k<m;k++){const p=pr[Math.floor(R()*pr.length)];it.push({id:p.id,q:1+Math.floor(R()*2),p:p.price,c:p.cost})}sales.push({id:uid(),d:ds(z),cl:cl[Math.floor(R()*4)].id,items:it,disc:0,pay:PAYS[Math.floor(R()*4)]})}}
+ const t=today().slice(0,7);
+ return{products:pr,clients:cl,sales,expenses:[{id:uid(),d:t+'-02',c:'Publicidad en Instagram',cat:'Marketing',a:120},{id:uid(),d:t+'-03',c:'Bolsas y empaques',cat:'Empaques',a:60},{id:uid(),d:t+'-04',c:'Delivery',cat:'Envíos',a:45}]}}
+function load(){try{S=JSON.parse(localStorage.getItem(K))}catch(e){}HAD=!!S;if(!S)S=seed()}
+function save(){try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}clearTimeout(tm);tm=setTimeout(cloud,1500)}
+const P=id=>S.products.find(p=>p.id==id),C=id=>S.clients.find(c=>c.id==id);
+const sT=s=>s.items.reduce((a,i)=>a+i.q*i.p,0)-(s.disc||0),sC=s=>s.items.reduce((a,i)=>a+i.q*i.c,0),tot=a=>a.reduce((x,s)=>x+sT(s),0),cogs=a=>a.reduce((x,s)=>x+sC(s),0);
+function mon(d){const z=new Date(d+'T12:00');z.setDate(z.getDate()-(z.getDay()+6)%7);return ds(z)}
+const T=[['panel','Panel'],['ventas','Ventas'],['productos','Productos'],['inventario','Inventario'],['clientes','Clientes'],['finanzas','Finanzas'],['copia','Copia de seguridad'],['juego','Juego']];
+function go(k){tab=k;render()}
+function thumb(p){return p.img?`<div class="im" style="background-image:url(${p.img})"></div>`:`<div class="im" style="background:${esc(p.col)}">${esc((p.name||'?')[0].toUpperCase())}</div>`}
+function series(){const o=[],n=new Date();
+ if(mode=='d')for(let i=13;i>=0;i--){const z=new Date();z.setDate(n.getDate()-i);const k=ds(z);o.push([k.slice(8)+'/'+k.slice(5,7),tot(S.sales.filter(s=>s.d==k))])}
+ else if(mode=='w')for(let i=7;i>=0;i--){const z=new Date();z.setDate(n.getDate()-7*i);const k=mon(ds(z));o.push([k.slice(8)+'/'+k.slice(5,7),tot(S.sales.filter(s=>mon(s.d)==k))])}
+ else for(let i=5;i>=0;i--){const z=new Date(n.getFullYear(),n.getMonth()-i,1),k=ds(z).slice(0,7);o.push([MES[z.getMonth()],tot(S.sales.filter(s=>s.d.slice(0,7)==k))])}
+ return o}
+function chart(){const a=series(),m=Math.max(1,...a.map(x=>x[1])),w=600/a.length;
+ return `<svg viewBox="0 0 600 190" width="100%" role="img" aria-label="Ventas por periodo">`+a.map((x,i)=>{const h=x[1]/m*125;return `<rect x="${i*w+w*.18}" y="${150-h}" width="${w*.64}" height="${h}" rx="6" fill="var(--p)"/><text x="${i*w+w/2}" y="170" text-anchor="middle" font-size="11" fill="var(--mut)">${x[0]}</text>${x[1]?`<text x="${i*w+w/2}" y="${144-h}" text-anchor="middle" font-size="10" fill="var(--ink)">${Math.round(x[1])}</text>`:''}`}).join('')+`</svg>`}
+function vPanel(){
+ const td=today(),wk=mon(td),mo=td.slice(0,7),sd=S.sales.filter(s=>s.d==td),sw=S.sales.filter(s=>mon(s.d)==wk),sm=S.sales.filter(s=>s.d.slice(0,7)==mo);
+ const gm=S.expenses.filter(e=>e.d.slice(0,7)==mo).reduce((a,e)=>a+e.a,0),ut=tot(sm)-cogs(sm)-gm;
+ const cnt={};sm.forEach(s=>s.items.forEach(i=>cnt[i.id]=(cnt[i.id]||0)+i.q));
+ const top=Object.entries(cnt).sort((a,b)=>b[1]-a[1]).slice(0,5),low=S.products.filter(p=>p.stock<=p.min);
+ const k=(t,s,c)=>`<div class="kpi ${c||''}"><span>${t}</span><b>${fmt(tot(s))}</b><span>${s.length} ventas</span></div>`;
+ return `<div class="grid">${k('Hoy',sd,'p')}${k('Esta semana',sw)}${k('Este mes',sm,'d')}<div class="kpi"><span>Utilidad neta del mes</span><b class="${ut<0?'neg':''}">${fmt(ut)}</b><span>después de costos y gastos</span></div></div>
+ <div style="margin-top:14px">${goalHTML(tot(sm))}</div><div class="card"><div class="sp"><h3>Ventas</h3><div class="row" style="margin:0">${[['d','Por día'],['w','Por semana'],['m','Por mes']].map(x=>`<button class="tb ${mode==x[0]?'on':''}" onclick="mode='${x[0]}';render()">${x[1]}</button>`).join('')}</div></div>${chart()}</div>
+ <div class="two"><div class="card"><h3>Más vendidos del mes</h3>${top.length?top.map(([id,n])=>`<div class="sp" style="padding:6px 0"><span>${esc(P(id)?.name||'Producto eliminado')}</span><b>${n} uds</b></div>`).join(''):'<p class="mu">Aún no hay ventas este mes.</p>'}</div>
+ <div class="card"><h3>Stock por reponer</h3>${low.length?low.map(p=>`<div class="sp" style="padding:6px 0"><span>${esc(p.name)}</span><span class="tag w2">${p.stock} uds</span></div>`).join(''):'<p class="mu">Todo el inventario está en orden.</p>'}</div></div>
+ <div class="card"><h3>Últimas ventas</h3>${S.sales.slice().sort((a,b)=>b.d.localeCompare(a.d)).slice(0,5).map(s=>`<div class="sp" style="padding:6px 0"><span>${s.d} · ${esc(C(s.cl)?.name||'Cliente general')}</span><b>${fmt(sT(s))}</b></div>`).join('')||'<p class="mu">Registra tu primera venta en la pestaña Ventas.</p>'}</div>
+ <div class="row"><button class="g sm dn" id="rs" onclick="rst()">Borrar datos de ejemplo y empezar desde cero</button></div>`}
+function rst(){if(!arm){arm=1;$('#rs').textContent='¿Seguro? Toca otra vez para borrar todo';return}arm=0;S={products:[],clients:[],sales:[],expenses:[]};save();render()}
+function vProd(){
+ const l=S.products.filter(p=>(!cat||p.cat==cat)&&p.name.toLowerCase().includes(q.toLowerCase()));
+ return `<div class="card"><div class="sp"><h3>Productos (${S.products.length})</h3><button class="b" onclick="openProd()">Agregar producto</button></div>
+ <div class="r2" style="margin-top:10px"><input placeholder="Buscar producto" value="${esc(q)}" oninput="q=this.value;rl('pl')"><select onchange="cat=this.value;rl('pl')"><option value="">Todas las categorías</option>${CATS.map(c=>`<option ${c==cat?'selected':''}>${c}</option>`).join('')}</select></div></div><div class="pg" id="pl">${pl(l)}</div>`}
+function pl(l){return l.map(p=>`<div class="pc" onclick="openProd('${p.id}')" style="cursor:pointer">${thumb(p)}<div class="in"><b>${esc(p.name)}</b><span class="mu">${p.cat}</span><div class="sp"><b class="pos">${fmt(p.price)}</b><span class="tag ${p.stock<=p.min?'w2':''}">${p.stock} uds</span></div></div></div>`).join('')||'<p class="mu">No hay productos. Agrega el primero.</p>'}
+function rl(){const l=S.products.filter(p=>(!cat||p.cat==cat)&&p.name.toLowerCase().includes(q.toLowerCase()));$('#pl').innerHTML=pl(l)}
+function openProd(id){const p=id?P(id):{name:'',cat:'Rostro',price:'',cost:'',stock:0,min:3,col:'#D95C7A',img:''};tmp=p.img;arm=0;
+ $('#m').innerHTML=`<div class="mb" onclick="if(event.target==this)cm()"><div class="md"><h3>${id?'Editar':'Nuevo'} producto</h3><br>
+ <label>Nombre<input id="f1" value="${esc(p.name)}"></label>
+ <div class="r2"><label>Categoría<select id="f2">${CATS.map(c=>`<option ${c==p.cat?'selected':''}>${c}</option>`).join('')}</select></label><label>Tono o color<input id="f7" type="color" value="${p.col}"></label></div>
+ <div class="r2"><label>Precio de venta (S/)<input id="f3" type="number" step="0.01" value="${p.price}"></label><label>Costo (S/)<input id="f4" type="number" step="0.01" value="${p.cost}"></label></div>
+ <div class="r2"><label>Stock<input id="f5" type="number" value="${p.stock}"></label><label>Avisar desde<input id="f6" type="number" value="${p.min}"></label></div>
+ <label>Foto del producto<input type="file" accept="image/*" onchange="pimg(this)"></label><div class="pv" id="pv">${tmp?`<img src="${tmp}" alt="">`:''}</div>
+ <div class="row"><button class="b" onclick="sp('${id||''}')">Guardar</button><button class="g" onclick="cm()">Cancelar</button>${id?`<button class="g dn" id="del" onclick="dp('${id}')">Eliminar</button>`:''}</div></div></div>`}
+function cm(){$('#m').innerHTML=''}
+function pimg(el){const f=el.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{const i=new Image();i.onload=()=>{const c=document.createElement('canvas'),s=Math.min(1,320/Math.max(i.width,i.height));c.width=i.width*s;c.height=i.height*s;c.getContext('2d').drawImage(i,0,0,c.width,c.height);tmp=c.toDataURL('image/jpeg',.75);$('#pv').innerHTML=`<img src="${tmp}" alt="">`};i.src=r.result};r.readAsDataURL(f)}
+function sp(id){const n=$('#f1').value.trim(),pr=parseFloat($('#f3').value);if(!n||isNaN(pr)){$('#f1').style.borderColor='var(--wr)';$('#f3').style.borderColor='var(--wr)';return}
+ const o={id:id||uid(),name:n,cat:$('#f2').value,col:$('#f7').value,price:pr,cost:parseFloat($('#f4').value)||0,stock:parseInt($('#f5').value)||0,min:parseInt($('#f6').value)||0,img:tmp};
+ if(id)S.products[S.products.findIndex(p=>p.id==id)]=o;else S.products.push(o);save();cm();render()}
+function dp(id){if(!arm){arm=1;$('#del').textContent='¿Seguro? Toca otra vez';return}S.products=S.products.filter(p=>p.id!=id);save();cm();render()}
+function vInv(){const u=S.products.reduce((a,p)=>a+p.stock,0),vc=S.products.reduce((a,p)=>a+p.stock*p.cost,0),vv=S.products.reduce((a,p)=>a+p.stock*p.price,0);
+ return `<div class="grid"><div class="kpi"><span>Unidades en stock</span><b>${u}</b></div><div class="kpi"><span>Valor al costo</span><b>${fmt(vc)}</b></div><div class="kpi p"><span>Valor de venta</span><b>${fmt(vv)}</b></div></div>
+ <div class="card tw" style="margin-top:14px"><table><tr><th>Producto</th><th>Categoría</th><th>Stock</th><th>Estado</th><th>Ajustar</th></tr>${S.products.map(p=>`<tr><td>${esc(p.name)}</td><td>${p.cat}</td><td><b>${p.stock}</b></td><td>${p.stock==0?'<span class="tag w2">Agotado</span>':p.stock<=p.min?'<span class="tag w2">Reponer</span>':'<span class="tag ok">Bien</span>'}</td><td><button class="g sm" onclick="adj('${p.id}',-1)">−</button> <button class="g sm" onclick="adj('${p.id}',1)">+</button> <button class="g sm" onclick="adj('${p.id}',10)">+10</button></td></tr>`).join('')}</table></div>`}
+function adj(id,n){const p=P(id);p.stock=Math.max(0,p.stock+n);save();render()}
+function vVen(){
+ const ct=cart.reduce((a,i)=>a+i.q*(P(i.id)?.price||0),0),av=S.products.filter(p=>p.stock>0);
+ return `<div class="two"><div class="card"><h3>Nueva venta</h3><br>
+ <label>Cliente<select onchange="F.cl=this.value"><option value="">Cliente general</option>${S.clients.map(c=>`<option value="${c.id}" ${F.cl==c.id?'selected':''}>${esc(c.name)}</option>`).join('')}</select></label>
+ <div class="r2"><label>Producto<select id="sps">${av.map(p=>`<option value="${p.id}">${esc(p.name)} (${p.stock})</option>`).join('')}</select></label><label>Cantidad<input id="sq" type="number" min="1" value="1"></label></div>
+ <button class="g" onclick="ac()">Agregar al carrito</button>
+ <div style="margin:12px 0">${cart.map((i,x)=>`<div class="sp" style="padding:5px 0"><span>${i.q} × ${esc(P(i.id).name)}</span><span>${fmt(i.q*P(i.id).price)} <button class="g sm dn" onclick="cart.splice(${x},1);render()">Quitar</button></span></div>`).join('')||'<p class="mu">El carrito está vacío.</p>'}</div>
+ <div class="r2"><label>Descuento (S/)<input type="number" min="0" value="${F.disc}" oninput="F.disc=+this.value||0"></label><label>Método de pago<select onchange="F.pay=this.value">${PAYS.map(x=>`<option ${F.pay==x?'selected':''}>${x}</option>`).join('')}</select></label></div>
+ <div class="sp"><h3>Total ${fmt(ct)}</h3><button class="b" onclick="rv()">Registrar venta</button></div></div>
+ <div class="card"><h3>Historial</h3><div class="tw"><table>${S.sales.slice().sort((a,b)=>b.d.localeCompare(a.d)).slice(0,40).map(s=>`<tr><td>${s.d}</td><td>${esc(C(s.cl)?.name||'General')}</td><td>${s.items.reduce((a,i)=>a+i.q,0)} uds</td><td>${s.pay}</td><td><b>${fmt(sT(s))}</b></td><td><button class="g sm dn" onclick="av('${s.id}',this)">Anular</button></td></tr>`).join('')}</table></div></div></div>`}
+function ac(){const id=$('#sps')?.value,n=parseInt($('#sq').value)||1;if(!id)return;const p=P(id),e=cart.find(i=>i.id==id),have=(e?e.q:0)+n;if(have>p.stock){$('#sq').style.borderColor='var(--wr)';return}if(e)e.q=have;else cart.push({id,q:n});render()}
+function rv(){if(!cart.length)return;const it=cart.map(i=>{const p=P(i.id);p.stock=Math.max(0,p.stock-i.q);return{id:i.id,q:i.q,p:p.price,c:p.cost}});S.sales.push({id:uid(),d:today(),cl:F.cl,items:it,disc:F.disc,pay:F.pay});cart=[];F.disc=0;save();render()}
+function vCli(){
+ const st=S.clients.map(c=>{const s=S.sales.filter(x=>x.cl==c.id);return{c,n:s.length,t:tot(s),l:s.map(x=>x.d).sort().pop()||'—'}}).sort((a,b)=>b.t-a.t);
+ return `<div class="two"><div class="card"><h3>Nuevo cliente</h3><br><label>Nombre<input id="cn"></label><label>Teléfono<input id="cp"></label><label>Notas (tonos, gustos)<input id="cx"></label><button class="b" onclick="nc()">Guardar cliente</button></div>
+ <div class="card tw"><h3>Mis clientes (${S.clients.length})</h3><table><tr><th>Cliente</th><th>Compras</th><th>Total</th><th>Última</th></tr>${st.map(x=>`<tr><td><b>${esc(x.c.name)}</b><br><span class="mu">${esc(x.c.phone)} ${esc(x.c.note)}</span></td><td>${x.n}</td><td>${fmt(x.t)}</td><td>${x.l}</td></tr>`).join('')}</table></div></div>`}
+function nc(){const n=$('#cn').value.trim();if(!n){$('#cn').style.borderColor='var(--wr)';return}S.clients.push({id:uid(),name:n,phone:$('#cp').value,note:$('#cx').value});save();render()}
+function vFin(){
+ const ms=[];for(let i=0;i<6;i++){const z=new Date(new Date().getFullYear(),new Date().getMonth()-i,1);ms.push(ds(z).slice(0,7))}
+ const sm=S.sales.filter(s=>s.d.slice(0,7)==fm),ex=S.expenses.filter(e=>e.d.slice(0,7)==fm).sort((a,b)=>b.d.localeCompare(a.d)),ing=tot(sm),cg=cogs(sm),ga=ex.reduce((a,e)=>a+e.a,0),ut=ing-cg-ga;
+ const by={};sm.forEach(s=>by[s.pay]=(by[s.pay]||0)+sT(s));
+ return `<div class="card sp"><h3>Finanzas</h3><select style="max-width:200px" onchange="fm=this.value;render()">${ms.map(m=>`<option value="${m}" ${m==fm?'selected':''}>${MES[+m.slice(5)-1]} ${m.slice(0,4)}</option>`).join('')}</select></div>
+ <div class="grid"><div class="kpi p"><span>Ingresos</span><b>${fmt(ing)}</b></div><div class="kpi"><span>Costo de productos</span><b>${fmt(cg)}</b></div><div class="kpi"><span>Gastos</span><b>${fmt(ga)}</b></div><div class="kpi d"><span>Utilidad neta · margen ${ing?Math.round(ut/ing*100):0}%</span><b>${fmt(ut)}</b></div></div>
+ <div class="two" style="margin-top:14px"><div class="card"><h3>Registrar gasto</h3><br><label>Concepto<input id="gc"></label><div class="r2"><label>Monto (S/)<input id="ga" type="number" step="0.01"></label><label>Tipo<select id="gt">${['Marketing','Empaques','Envíos','Alquiler','Compra de mercadería','Otros'].map(x=>`<option>${x}</option>`).join('')}</select></label></div><button class="b" onclick="ng()">Guardar gasto</button>
+ <h3 style="margin-top:18px">Ingresos por método de pago</h3>${Object.entries(by).map(([k,v])=>`<div class="sp" style="padding:5px 0"><span>${k}</span><b>${fmt(v)}</b></div>`).join('')||'<p class="mu">Sin ventas en este mes.</p>'}</div>
+ <div class="card tw"><h3>Gastos del mes</h3><table>${ex.map(e=>`<tr><td>${e.d}</td><td>${esc(e.c)}<br><span class="mu">${e.cat}</span></td><td>${fmt(e.a)}</td><td><button class="g sm dn" onclick="dg('${e.id}')">Quitar</button></td></tr>`).join('')||'<tr><td class="mu">Sin gastos registrados.</td></tr>'}</table></div></div>`}
+function ng(){const a=parseFloat($('#ga').value),c=$('#gc').value.trim();if(!c||isNaN(a)){$('#gc').style.borderColor='var(--wr)';return}S.expenses.push({id:uid(),d:today(),c,cat:$('#gt').value,a});fm=today().slice(0,7);save();render()}
+function dg(id){S.expenses=S.expenses.filter(e=>e.id!=id);save();render()}
+function render(){$('#nav').innerHTML=T.map(([k,l])=>`<button class="tb ${tab==k?'on':''}" onclick="go('${k}')">${l}</button>`).join('');
+ $('#dt').textContent=new Date().toLocaleDateString('es-PE',{weekday:'long',day:'numeric',month:'long'});
+ $('#app').innerHTML={panel:vPanel,ventas:vVen,productos:vProd,inventario:vInv,clientes:vCli,finanzas:vFin,copia:vCop,juego:vJue}[tab]()}
+let HAD=false,DB=null,UID=null,tm,G=null;
+function goalHTML(v){const g=S.goal||0,pc=g?Math.min(100,Math.round(v/g*100)):0;return `<div class="card" style="margin:0"><div class="sp"><h3>Meta del mes</h3><label style="margin:0">S/ <input type="number" style="width:130px;display:inline-block" value="${g||''}" placeholder="Tu meta" onchange="S.goal=+this.value||0;save();render()"></label></div>${g?`<div class="bar" style="margin:10px 0 4px"><i style="width:${pc}%"></i></div><span class="mu">${pc}% de tu meta · te faltan ${fmt(Math.max(0,g-v))}</span>`:'<p class="mu">Define cuánto quieres vender este mes y sigue tu avance.</p>'}</div>`}
+function av(id,b){if(arm!==id){arm=id;b.textContent='¿Seguro?';return}arm=0;const s=S.sales.find(x=>x.id==id);if(!s)return;s.items.forEach(i=>{const p=P(i.id);if(p)p.stock+=i.q});S.sales=S.sales.filter(x=>x.id!=id);save();render()}
+async function initCloud(){try{if(typeof claude==='undefined')return;const db=await claude.use('db'),us=await claude.use('user');if(!db||!us)return;UID=await us.id();DB=db;if(!HAD){const sn=await db.collection('data/users/'+UID).doc('backup').get();if(sn.exists){const o=JSON.parse(sn.data().json);if(o&&o.products&&o.sales){S=o;try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}render();return}}}cloud()}catch(e){}}
+async function cloud(){if(!DB)return;try{let j=JSON.stringify(S);if(j.length>240000)j=JSON.stringify({...S,products:S.products.map(p=>({...p,img:''}))});if(j.length>240000)return;await DB.collection('data/users/'+UID).doc('backup').set({json:j,at:Date.now()});const e=$('#cs');if(e)e.textContent='Copia en la nube actualizada hace un momento.'}catch(e){}}
+async function exp(){try{const j=JSON.stringify(S),n='glow-ventas-copia-'+today()+'.json';if(typeof claude==='undefined'){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([j],{type:'application/json'}));a.download=n;a.click();$('#bm').textContent='Copia descargada.';return}const d=await claude.use('downloads');if(!d){$('#bm').textContent='Descargar no est\u00e1 disponible aqu\u00ed.';return}await d.save({filename:n,data:j});$('#bm').textContent='Copia descargada.'}catch(e){$('#bm').textContent='No se guard\u00f3 la copia. Intenta otra vez.'}}
+function imp(el){const f=el.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{try{const o=JSON.parse(r.result);if(!o.products||!o.sales)throw 0;S=o;save();render()}catch(e){$('#bm').textContent='Ese archivo no es una copia válida.'}};r.readAsText(f)}
+function vCop(){return `<div class="two"><div class="card"><h3>Copia automática en la nube</h3><p class="mu" id="cs">${DB?'Tus datos se guardan solos en tu cuenta cada vez que haces un cambio. Si abres la app en otro dispositivo con tu cuenta, se recuperan.':'La copia en la nube se activa al abrir la app con tu cuenta de Claude. Mientras tanto, usa la copia en archivo.'}</p><p class="mu">Si tienes muchas fotos, la nube guarda los datos sin las fotos. El archivo sí las incluye.</p></div>
+<div class="card"><h3>Copia en archivo</h3><p class="mu">Descarga un archivo con todo: productos, fotos, ventas, clientes y gastos. Hazlo una vez por semana.</p><button class="b" onclick="exp()">Descargar copia</button><label style="margin-top:14px">Restaurar desde un archivo<input type="file" accept=".json,application/json" onchange="imp(this)"></label><p id="bm" class="pos"></p></div></div>`}
+function ng2(){const e=['💄','💅','🪞','🌸','✨','💋','🎀','🧴'];G={c:[...e,...e].sort(()=>Math.random()-.5).map(x=>({x,o:0,m:0})),f:[],mv:0,lock:0};render()}
+function fl(i){const c=G.c[i];if(G.lock||c.o||c.m)return;c.o=1;G.f.push(i);if(G.f.length==2){G.mv++;const[a,b]=G.f;if(G.c[a].x==G.c[b].x){G.c[a].m=G.c[b].m=1;G.f=[]}else{G.lock=1;render();setTimeout(()=>{G.c[a].o=G.c[b].o=0;G.f=[];G.lock=0;render()},800);return}}render()}
+function vJue(){if(!G)ng2();const w=G.c.every(c=>c.m);if(w&&(!S.best||G.mv<S.best)){S.best=G.mv;save()}return `<div class="card" style="text-align:center"><h3>Memoria Glow</h3><p class="mu">Encuentra las 8 parejas de maquillaje con la menor cantidad de intentos.</p><div class="sp" style="justify-content:center;gap:24px"><span>Intentos: <b>${G.mv}</b></span><span>Mejor marca: <b>${S.best||'—'}</b></span></div>${w?`<h3 class="pos" style="margin-top:10px">¡Lo lograste en ${G.mv} intentos!</h3>`:''}<div class="gm">${G.c.map((c,i)=>`<button class="cd ${c.o||c.m?'o':''} ${c.m?'m':''}" onclick="fl(${i})" aria-label="Carta">${c.o||c.m?c.x:''}</button>`).join('')}</div><button class="b" onclick="ng2()">Nueva partida</button></div>`}
+load();render();initCloud();
+</script><script>if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))</script></body></html>
